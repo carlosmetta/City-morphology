@@ -1,0 +1,5 @@
+numpy
+matplotlib
+torch
+torchvision
+osmnx>=2.0                 # graphs were built with 2.1.1; ox.convert needs 2.x
