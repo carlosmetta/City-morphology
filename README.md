@@ -7,7 +7,7 @@ This project trains a convolutional network on 1 km street-network crops from 57
 The repo has two parts:
 
 - **`training/`** — the notebook that trains the model with self-supervised contrastive learning.
-- **`eyetest/`** — a Streamlit app for checking, by eye and by measurement, whether the fingerprints actually capture morphology. The core question it asks: *does a grid query return grids from other cities?*
+- **`eyetest/`** — a [Streamlit](https://github.com/carlosmetta/City-morphology) app for checking, by eye and by measurement, whether the fingerprints actually capture morphology. The core question it asks: *does a grid query return grids from other cities?*
 
 ![Query crops from three held-out cities and their five most similar places in other cities](docs/hero_neighbours.png)
 
